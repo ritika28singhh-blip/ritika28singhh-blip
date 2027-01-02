@@ -93,6 +93,7 @@
 | **Stock Market Prediction** | ML project using Random Forest, KNN, Bagging Regressor, and Gradient Boosting for forecasting. | `Python` · `Scikit-Learn` · `Pandas` |
 | **RTILA Google Search Agent** | Browser automation agent built for automated keyword search, website verification, and ranking analysis. | `RTILA X` · `Browser Automation` · `Web Scraping` |
 | **EV Traction System Simulation** | MATLAB/Simulink comparison and evaluation of different electric vehicle motor topologies. | `MATLAB` · `Simulink` · `EV Power Systems` |
+| **Autonomous Delivery Robot** | Lua-based CoppeliaSim simulation featuring differential-drive navigation, proximity-based obstacle detection and automated parcel delivery. | `CoppeliaSim` · `Lua` · `Robot Kinematics` · `Autonomous Navigation` |
 
 <br/>
 
